@@ -14,4 +14,4 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
-...
+API Gateway sends `GET /books/{key}` to `book-analyzer-dev`. Chalice puts the HTTP routes in this function so it can handle API Gateway requests and return HTTP responses. The existing `book-analyzer-dev-analyze_new_book` handles S3 uploads and saves their analysis to Atlas.
